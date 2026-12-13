@@ -1,0 +1,89 @@
+{
+  "brand": "Webin Agentic Intel Hub",
+  "networks": [
+    {
+      "name": "webin_intel_hub",
+      "front_man": "coordinator_agent",
+      "hocon": "./webin_intel_hub.network.json",
+      "description": "Audit mcp.json security and live AI model pricing/CVEs, inspect grounded Korea KRX/KOSPI corporate signals and SaaS pricing benchmarks, and seal SHA-256 due-diligence dossiers in your browser.",
+      "tags": [
+        "agentified-website",
+        "multi-agent",
+        "mcp-security",
+        "ai-finops",
+        "krx-signals",
+        "saas-pricing"
+      ],
+      "sample_queries": [
+        "Audit our MCP stack security and compare the latest live AI model pricing and OSV.dev CVEs.",
+        "Inspect Samsung Electronics (005930) valuation, KOSPI close, and recent KOSCOM disclosures.",
+        "Benchmark live GitHub SaaS pricing tiers and check our workspace brief.",
+        "Seal the current due-diligence findings into a SHA-256 audit dossier under analyst name Alex Kim.",
+        "Can you execute live stock trades on KRX or pay x402 invoices with my wallet automatically?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://agent-atlas-phi.vercel.app"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Closed peer policy: calls only Agent Atlas (https://agent-atlas-phi.vercel.app) after explicit visitor consent, plus Webin Studio live free intelligence previews via registered site actions."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "webin_intel_hub",
+    "front_man": "coordinator_agent",
+    "available": false,
+    "reason": "This is a static GitHub Pages Open Agentic Website; companion Streamable HTTP MCP tools are hosted separately at https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp."
+  },
+  "theme": {
+    "primary": "#1a4fd6"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "webin_intel_hub",
+        "front_man": "coordinator_agent",
+        "aliases": [
+          "webin_intel_hub",
+          "coordinator_agent"
+        ],
+        "url": "webin_intel_hub"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_hub_state",
+      "fetch_ai_mcp_intel",
+      "scan_mcp_config",
+      "fetch_kr_corporate_signals",
+      "fetch_saas_pricing",
+      "save_audit_note",
+      "seal_audit_dossier"
+    ]
+  }
+}

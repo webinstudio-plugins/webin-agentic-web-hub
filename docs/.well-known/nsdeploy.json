@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "webin_intel_hub",
+      "front_man": "coordinator_agent",
+      "aliases": [
+        "webin_intel_hub",
+        "coordinator_agent"
+      ],
+      "url": "webin_intel_hub"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

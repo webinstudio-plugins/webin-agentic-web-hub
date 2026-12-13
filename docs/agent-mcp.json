@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "webin_intel_hub",
+  "front_man": "coordinator_agent",
+  "available": false,
+  "reason": "This is a static GitHub Pages Open Agentic Website; companion Streamable HTTP MCP tools are hosted separately at https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp."
+}

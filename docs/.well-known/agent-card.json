@@ -1,0 +1,49 @@
+{
+  "name": "Webin Agentic Intel Hub",
+  "description": "3-agent browser-native Open Agentic Website (MVP Profile 0.3) by Webin Studio for MCP config security auditing, live 450+ AI model pricing & OSV.dev CVE checks, grounded bilingual Korea KRX/KOSPI corporate signals, live SaaS pricing benchmarks, and Web Crypto SHA-256 dossier sealing.",
+  "url": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "Webin Studio",
+    "url": "https://webinstudio-plugins.github.io/webin-studio-products/",
+    "contactEmail": "support@webinstudio.co.kr"
+  },
+  "documentationUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/",
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false,
+    "stateTransitionHistory": true
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/markdown", "application/json"],
+  "skills": [
+    {
+      "id": "ai_security_finops_audit",
+      "name": "MCP Security & AI FinOps Audit",
+      "description": "Audits mcp.json configs locally in-browser with automatic secret redaction and fetches live AI model catalog pricing and OSV.dev CVEs.",
+      "tags": ["mcp", "security", "cve", "finops", "ai-pricing"]
+    },
+    {
+      "id": "korea_krx_corporate_signals",
+      "name": "Korea KRX / KOSPI Corporate Signals",
+      "description": "Returns live grounded bilingual Samsung Electronics (005930) valuation, PER/PBR, foreign ownership, KOSPI index close, and KOSCOM disclosures.",
+      "tags": ["krx", "kospi", "korea", "disclosures", "finance"]
+    },
+    {
+      "id": "saas_pricing_benchmark",
+      "name": "Live SaaS Pricing Benchmark",
+      "description": "Extracts structured live GitHub SaaS pricing tiers, billing models, unit prices, and SHA-256 page fingerprint.",
+      "tags": ["saas", "pricing", "benchmarks"]
+    }
+  ],
+  "extensions": {
+    "openAgenticWeb": {
+      "profile": "MVP-0.3",
+      "manifestUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/agent-manifest.json",
+      "networkUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
+      "networkJsonUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub.network.json",
+      "actionBridgeUrl": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/bridge/action-bridge.html",
+      "companionMcpEndpoint": "https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp"
+    }
+  }
+}

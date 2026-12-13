@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "webin_intel_hub"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
