@@ -4,6 +4,23 @@ A 100% static, **$0-cost**, spec-conformant **Open Agentic Website (Worldwide Ag
 
 Three specialized browser-native Neuro SAN agents collaborate directly inside the visitor's browser with live Streamable HTTP MCP previews (`https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/mcp` and `/v1/preview/*`), a deterministic browser-local `mcp.json` security & token-overhead auditor, a deny-by-default `sly_data` private vault, an explicit human-confirmed Web Crypto SHA-256 Audit Dossier ledger, and cross-origin peer composition.
 
+- **Live Deployed Site (GitHub Pages)**: [`https://webinstudio-plugins.github.io/webin-agentic-web-hub/`](https://webinstudio-plugins.github.io/webin-agentic-web-hub/)
+- **Published Network URL**: `https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub`
+- **1080p Demo Walkthrough Video (68s, H.264 MP4)**: [`docs/webin_agentic_hub_demo_1080p.mp4`](./docs/webin_agentic_hub_demo_1080p.mp4)
+
+---
+
+## Live Deployed Screenshots
+
+### 1. Live 3-Agent Neuro SAN Topology, Execution Trace & Browser-Local `sly_data` Vault
+![Webin Agentic Intel Hub — Live 3-Agent Topology, Execution Trace & sly_data Vault](./docs/screenshots/01_agentic_hub_overview.png)
+
+### 2. Live Zero-Key 3-Agent Briefing Output — Grounded Korea KRX/KOSPI (`005930`) & Live GitHub SaaS Pricing
+![Webin Agentic Intel Hub — Live KRX/KOSPI Corporate Signals & Live SaaS Pricing Benchmarks](./docs/screenshots/02_agentic_hub_live_briefing.png)
+
+### 3. Live Open Agentic Web Spec Conformance Inspector (`12 / 12 PASS`, MVP Profile 0.3)
+![Webin Agentic Intel Hub — Live Spec Conformance Inspector (12/12 PASS)](./docs/screenshots/03_agentic_hub_conformance.png)
+
 ---
 
 ## Multi-Agent Network (`webin_intel_hub`)
